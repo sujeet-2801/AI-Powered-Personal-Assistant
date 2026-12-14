@@ -1,0 +1,10 @@
+services:
+  - type: web
+    name: jarvis-personal-assistant
+    runtime: python
+    rootDir: Jarvis
+    buildCommand: pip install -r requirements.txt
+    startCommand: python web_server.py
+    envVars:
+      - key: GEMINI_API_KEY
+        sync: false
